@@ -1,0 +1,188 @@
+/* AMAZON-STYLE DARK THEME */
+
+:root {
+  --bg: #0F172A;
+  --card: #1E293B;
+  --line: #334155;
+  --tx: #F8FAFC;
+  --mu: #94A3B8;
+  --p: #FF9900;
+  --b: #38BDF8;
+  --ok: #22C55E;
+  --wa: #F59E0B;
+  --er: #EF4444;
+  --land: #263449;
+  --sea: #0B1220;
+  --pt: #111827;
+
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg);
+  color: var(--tx);
+}
+
+header {
+  background: #232F3E;
+  color: #F8FAFC;
+  border-bottom: 1px solid var(--line);
+}
+
+.logo,
+.logo small {
+  color: #F8FAFC;
+}
+
+nav {
+  background: var(--card);
+  border-top: 2px solid var(--line);
+}
+
+nav button {
+  color: var(--mu);
+}
+
+nav button.on {
+  background: rgba(255, 153, 0, 0.16);
+  color: #FFB84D;
+}
+
+.card,
+.tile {
+  background: var(--card);
+  color: var(--tx);
+  border-color: var(--line);
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.18);
+}
+
+input,
+select {
+  background: #0B1220;
+  color: #F8FAFC;
+  border: 2px solid var(--line);
+}
+
+input::placeholder {
+  color: #7C8BA1;
+}
+
+.btn {
+  background: #FF9900;
+  color: #111827;
+  border: none;
+}
+
+.btn:hover {
+  background: #E68A00;
+}
+
+.btn.g {
+  background: #334155;
+  color: #F8FAFC;
+}
+
+.btn.d {
+  background: #EF4444;
+  color: white;
+}
+
+.hero {
+  background: linear-gradient(
+    135deg,
+    #232F3E,
+    #172338
+  );
+  color: #F8FAFC;
+  border: 1px solid var(--line);
+}
+
+.hero p {
+  color: #CBD5E1;
+}
+
+.voicebox {
+  background: linear-gradient(
+    135deg,
+    #17263B,
+    #0F172A
+  );
+  color: #F8FAFC;
+  border: 1px solid var(--line);
+}
+
+.voicebox .mu,
+.voicebox .you {
+  color: #CBD5E1;
+}
+
+.bigmic {
+  background: linear-gradient(
+    135deg,
+    #FFB84D,
+    #FF9900
+  );
+}
+
+.mic {
+  background: #FF9900;
+}
+
+.chip {
+  background: var(--card);
+  color: #E2E8F0;
+  border-color: var(--line);
+}
+
+.chip.on {
+  background: #FF9900;
+  color: #111827;
+  border-color: #FF9900;
+}
+
+.qty button {
+  background: #334155;
+  color: #F8FAFC;
+}
+
+.pill {
+  background: rgba(34, 197, 94, 0.14);
+  color: #4ADE80;
+}
+
+.pill.w {
+  background: rgba(245, 158, 11, 0.16);
+  color: #FBBF24;
+}
+
+.map svg {
+  background: #0B1220;
+}
+
+.land {
+  fill: #263449;
+  stroke: #64748B;
+}
+
+.pin {
+  fill: #38BDF8;
+}
+
+.pin.hl {
+  fill: #FF9900;
+}
+
+.steps i {
+  background: #334155;
+}
+
+.steps i.on {
+  background: #FF9900;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #FF9900;
+  outline-offset: 2px;
+}
