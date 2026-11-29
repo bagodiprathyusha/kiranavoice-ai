@@ -4,7 +4,7 @@ Voice-first business assistant for India's kirana shopkeepers: record sales, sto
 
 Voice-first bookkeeping for India's kirana stores. Just speak, in Telugu or English, and KiranaVoice records your sales, tracks your stock and keeps a ledger of customer credit (udhaar). No typing, no spreadsheets.
 
-🔗 Live demo: add your Nimbus URL here
+🔗 Live demo: https://kiranvoice-ai.bytexl.live/
 
 Why KiranaVoice?
 
